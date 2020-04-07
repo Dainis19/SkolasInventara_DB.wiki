@@ -9,4 +9,4 @@ Kāpēc šāda datu bāze ir nepieciešama un svarīga
 # Mājaslapa
 Mājaslapai jābūt praktiskai un pārskatāmai no visām ierīcēm. Tā bija klienta galvenā prasība. Mājaslapai ir jābūt iespējais datu dzēšanai un ievadīšanai.
 
-![alt text]()
+![Mājas lapas galvenā lapa()
