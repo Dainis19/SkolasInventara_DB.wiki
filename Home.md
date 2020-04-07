@@ -7,7 +7,7 @@ Kāpēc šāda datu bāze ir nepieciešama un svarīga
 Šāda datu bāze ir nepieciešama, lai ērti varētu apskatīt visus datus, kas tajā ir iekļauti, mūsu gadījumā lietas, kas atrodas skolas inventārā. Un tā ir svarīga, lai varētu pārskatīt un rediģēt lietas, kas atrodas inventārā ērtāk.
 
 # Mājaslapa
-Mājaslapai jābūt praktiskai un pārskatāmai no visām ierīcēm. Tā bija klienta galvenā prasība. Mājaslapai ir jābūt iespējais datu dzēšanai un ievadīšanai.
+Mājaslapai jābūt praktiskai un pārskatāmai no visām ierīcēm. Tā bija klienta galvenā prasība. Mājaslapai ir jābūt iespējai datu dzēšanai un ievadīšanai.
 ### Mājas lapas galvenā lapa
 ![Mājas lapas galvenā lapa](https://github.com/Dainis19/SkolasInventara_DB/blob/master/M%C4%81jas%20lapas%20Main%20paga.jpg) 
 ### Mājas lapas datubāzes tabula
