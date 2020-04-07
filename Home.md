@@ -1,5 +1,5 @@
 # Esiet sveicināti SkolasInventara_DB wiki!
-##Kādu problēmu dotā datu bāze risina
+## Kādu problēmu dotā datu bāze risina
 
 Dotās datu bāzes modelis ir paredzēts skolas inventāra uzskaitei, jo šobrīd dati tiek vadīti Excel, bet izveidojot šo datu bāzi mēs uzlabosim to un tādejādi padarīsim to modernāku un efektīvāku.
 Kāpēc šāda datu bāze ir nepieciešama un svarīga
