@@ -9,5 +9,5 @@ Kāpēc šāda datu bāze ir nepieciešama un svarīga
 # Mājaslapa
 Mājaslapai jābūt praktiskai un pārskatāmai no visām ierīcēm. Tā bija klienta galvenā prasība. Mājaslapai ir jābūt iespējais datu dzēšanai un ievadīšanai.
 
-![Mājas lapas galvenā lapa(https://github.com/Dainis19/SkolasInventara_DB/blob/master/M%C4%81jas%20lapas%20Main%20paga.jpg) 
-![Mājas lapas datubāzes tabula(https://github.com/Dainis19/SkolasInventara_DB/blob/master/Tabula_DB.jpg)
+![Mājas lapas galvenā lapa](https://github.com/Dainis19/SkolasInventara_DB/blob/master/M%C4%81jas%20lapas%20Main%20paga.jpg) 
+![Mājas lapas datubāzes tabula](https://github.com/Dainis19/SkolasInventara_DB/blob/master/Tabula_DB.jpg)
