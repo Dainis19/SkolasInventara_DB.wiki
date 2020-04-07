@@ -5,3 +5,8 @@ Dotās datu bāzes modelis ir paredzēts skolas inventāra uzskaitei, jo šobrī
 Kāpēc šāda datu bāze ir nepieciešama un svarīga
  
 Šāda datu bāze ir nepieciešama, lai ērti varētu apskatīt visus datus, kas tajā ir iekļauti, mūsu gadījumā lietas, kas atrodas skolas inventārā. Un tā ir svarīga, lai varētu pārskatīt un rediģēt lietas, kas atrodas inventārā ērtāk.
+
+# Mājaslapa
+Mājaslapai jābūt praktiskai un pārskatāmai no visām ierīcēm. Tā bija klienta galvenā prasība. Mājaslapai ir jābūt iespējais datu dzēšanai un ievadīšanai.
+
+![alt text]()
