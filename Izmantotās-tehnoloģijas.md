@@ -8,4 +8,4 @@
 
 * ## Visual Studio Code [Uz programmas mājaslapu](https://code.visualstudio.com/)
 ![a](https://github.com/Dainis19/SkolasInventara_DB/blob/master/bildes/Vizuala%20studija.png)
- Šeit es veidoju mājas lapu, izmantojot HTML , BOOTSTRAP , JAVASCRIPT , CSS programmēšanas valodas.
+ Šeit es veidoju mājaslapu, izmantojot HTML , BOOTSTRAP , JAVASCRIPT , CSS programmēšanas valodas.
