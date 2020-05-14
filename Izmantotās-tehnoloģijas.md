@@ -4,7 +4,7 @@
 
 * ## Microsoft SQL Server Management Studio [Uz programmas mājaslapu](https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-ver15) 
 ![](https://github.com/Dainis19/SkolasInventara_DB/blob/master/bildes/MSSMS.png) </br>
-  ### Šajā programmā es veidoju jau gatavu datu bāzes modeli, kuru tad liksim iekšā mājas lapas kodā.
+  ### Šajā programmā es veidoju jau gatavu datu bāzes modeli, kuru tad likšu iekšā mājas lapas kodā.
 
 * ## Draftium [Uz Draftium mājaslapu](https://draftium.com/)! 
 ![](https://github.com/Dainis19/SkolasInventara_DB/blob/master/bildes/majaslapas_proto.png) 
