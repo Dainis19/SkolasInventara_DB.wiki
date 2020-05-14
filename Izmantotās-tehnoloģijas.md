@@ -1,4 +1,5 @@
-* ### DB Designer [Uz DB Designer mājas lapu](https://www.dbdesigner.net/) Šajā mājaslapā es modelēju datubāzes loģisko modeli
+* ### DB Designer [Uz DB Designer mājas lapu](https://www.dbdesigner.net/) ,šajā mājaslapā es modelēju datubāzes loģisko modeli. <br/>
+
 ![Šajā mājaslapā es modelēju datubāzes loģisko modeli]
 (https://github.com/Dainis19/SkolasInventara_DB/blob/master/bildes/DB_Designer.png)
 * ### Microsoft SQL Server Management Studio [Uz programmas mājaslapu](https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-ver15)
