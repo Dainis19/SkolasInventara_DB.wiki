@@ -1,1 +1,1 @@
-# attīstība
+### Manuprāt vēl vairāk "pieslīpējot" projektu viņu var attīstīt kā ļoti labi funckionējošu mājaslapu priekš datu salasīšanas. Es šajā projektā uzlabotu vēl dizainu un izdarītu tā lai dati ir tabulā, kas man vēl nav sanācis.
