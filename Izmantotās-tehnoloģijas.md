@@ -8,7 +8,7 @@
 
 * ## Draftium [Uz Draftium mājaslapu](https://draftium.com/)! 
 ![](https://github.com/Dainis19/SkolasInventara_DB/blob/master/bildes/majaslapas_proto.png) 
-  ### Šajā mājaslapā es veidoju prototipu, kā uzmetumu mājaslapas dizainam. 
+  ### Šajā mājaslapā es veidoju prototipu, kā uzmetumu savas mājaslapas dizainam. 
 
 * ## Visual Studio Code [Uz programmas mājaslapu](https://code.visualstudio.com/) 
 ![](https://github.com/Dainis19/SkolasInventara_DB/blob/master/bildes/Vizuala%20studija.png)
