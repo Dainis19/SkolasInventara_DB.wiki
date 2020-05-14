@@ -1,1 +1,2 @@
 * ### DB Designer [Uz mājas lapu](https://www.dbdesigner.net/) 
+![Šajā mājaslapā es modelēju datubāzes loģisko modeli](https://github.com/Dainis19/SkolasInventara_DB/blob/master/bildes/DB_Designer.png)
