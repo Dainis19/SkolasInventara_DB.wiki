@@ -1,1 +1,1 @@
-Welcome to the SkolasInventara_DB wiki!
+Sveicnāta projekta "Skolas invetāra uzskaites sistēma" wiki lapā!
