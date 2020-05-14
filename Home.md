@@ -1,1 +1,1 @@
-Sveicnāta projekta "Skolas invetāra uzskaites sistēma" wiki lapā!
+# Sveicnāta projekta "Skolas invetāra uzskaites sistēma" wiki lapā!
