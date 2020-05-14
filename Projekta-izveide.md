@@ -11,7 +11,7 @@
 * ##  Nākamais solis bija mājaslapas prototipa izveide. To es darīju online programmā Draftim. Šis solis bija manuprāt viens no visvieglākajiem.
 ![](https://github.com/Dainis19/SkolasInventara_DB/blob/master/bildes/majaslapas_proto.png)
 
-* ##  Un pēdējais viss laika ietilpīgākais process - kodēšana. Šeit būs mazi fragmenti no svarģākajām koda daļām. 
+* ##  Un pēdējais viss laika ietilpīgākais process - kodēšana. Šeit būs mazi fragmenti no svargākajām koda daļām. 
 ![](https://github.com/Dainis19/SkolasInventara_DB/blob/master/bildes/HTML1.png)
 ![](https://github.com/Dainis19/SkolasInventara_DB/blob/master/bildes/HTML2.png)
 ![](https://github.com/Dainis19/SkolasInventara_DB/blob/master/bildes/Java1.png)
