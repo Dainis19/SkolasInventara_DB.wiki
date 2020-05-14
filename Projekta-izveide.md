@@ -1,4 +1,4 @@
-## * Viss sākās ar pašiem datu bāžu pamatu apgūšanu un loģiska modeļa izveidi onlainā programmā DB Designer 
+## * Viss sākās ar pašu datu bāžu pamatu apgūšanu un loģiska modeļa izveidi onlainā programmā DB Designer 
 ![](https://github.com/Dainis19/SkolasInventara_DB/blob/master/bildes/modelis.jpg)
 Šādi viss sanāca
 
