@@ -1,4 +1,4 @@
-## Sākuma lapa kurā redzams būs virsraktsa, neliels apraksts par mājaslapu un pogas.
+## Sākuma lapa kurā redzams būs virsrakts, neliels apraksts par mājaslapu un pogas.
 ![](https://github.com/Dainis19/SkolasInventara_DB/blob/master/bildes/S%C4%81kuma%20lapa.png)
 
 ## Poga "Sveiki!" Uz šīs pogas uzspiežot lietotājs vēl plašāk iepazīsies ar mājaslapas funckijām.
