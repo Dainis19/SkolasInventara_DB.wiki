@@ -6,10 +6,10 @@
 ![](https://github.com/Dainis19/SkolasInventara_DB/blob/master/bildes/MSSMS.png) </br>
   ### Šajā programmā es veidoju jau gatavu datu bāzes modeli, kuru tad liksim iekšā datu bāzes modeli, kuru tad liksim iekšā
 
-* ## Draftium [Uz Draftium mājaslapu](https://draftium.com/)![] 
-!(https://github.com/Dainis19/SkolasInventara_DB/blob/master/bildes/majaslapas_proto.png) </br>
+* ## Draftium [Uz Draftium mājaslapu](https://draftium.com/)! 
+![](https://github.com/Dainis19/SkolasInventara_DB/blob/master/bildes/majaslapas_proto.png) 
   ### Šajā mājaslapā es veidoju prototipu, kā uzmetumu mājaslapas dizainam prototipu, kā uzmetumu mājaslapas dizainam
 
 * ## Visual Studio Code [Uz programmas mājaslapu](https://code.visualstudio.com/) 
-![a](https://github.com/Dainis19/SkolasInventara_DB/blob/master/bildes/Vizuala%20studija.png)
+![](https://github.com/Dainis19/SkolasInventara_DB/blob/master/bildes/Vizuala%20studija.png)
    ### Šeit es veidoju mājaslapu, izmantojot HTML , BOOTSTRAP , JAVASCRIPT , CSS programmēšanas valodas.
