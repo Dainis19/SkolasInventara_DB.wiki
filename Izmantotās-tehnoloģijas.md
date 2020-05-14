@@ -12,4 +12,4 @@
 
 * ## Visual Studio Code [Uz programmas mājaslapu](https://code.visualstudio.com/) 
 ![](https://github.com/Dainis19/SkolasInventara_DB/blob/master/bildes/Vizuala%20studija.png)
-   ### Šeit es veidoju mājaslapas dizainu, izkārtojumu, krāsas, pogas un animācijas, izmantojot HTML , BOOTSTRAP , JAVASCRIPT , CSS programmēšanas valodas.
+   ### Šeit es veidoju mājaslapas dizainu, izkārtojumu, krāsas, pogas, animācijas un citas lietas. Izmantojot HTML , BOOTSTRAP , JAVASCRIPT , CSS programmēšanas valodas 
