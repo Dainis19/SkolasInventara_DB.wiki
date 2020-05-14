@@ -1,7 +1,6 @@
-  * [Home](https://github.com/Dainis19/SkolasInventara_DB/wiki)
-  * [Installation](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
-  * [Usage](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
-    * [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
-    * [Init mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
-    * [Command line modifiers](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
-  * [Roadmap](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
+  * [Sākums](https://github.com/Dainis19/SkolasInventara_DB/wiki)
+  * [Izmantotās tehnoloģijas](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
+  * [Projekta Izveide](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
+    * [Projekta attīstība](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
+    * [Projekts "Skolas invantāra uzskaites sistēma"](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
+    
