@@ -6,5 +6,6 @@
 
 * ## Draftium [Uz Draftium mājaslapu](https://draftium.com/)![Šajā mājaslapā es veidoju prototipu, kā uzmetumu mājaslapas dizainam](https://github.com/Dainis19/SkolasInventara_DB/blob/master/bildes/majaslapas_proto.png) Šajā mājaslapā es veidoju prototipu, kā uzmetumu mājaslapas dizainam
 
-* ## Visual Studio Code [Uz programmas mājaslapu](https://code.visualstudio.com/)![Šeit es veidoju mājas lapu, izmantojot HTML , BOOTSTRAP , JAVASCRIPT , CSS programmēšanas valodas ] 
-(https://github.com/Dainis19/SkolasInventara_DB/blob/master/bildes/Vizuala%20studija.png) 
+* ## Visual Studio Code [Uz programmas mājaslapu](https://code.visualstudio.com/)
+![Šeit es veidoju mājas lapu, izmantojot HTML , BOOTSTRAP , JAVASCRIPT , CSS programmēšanas valodas] 
+(https://github.com/Dainis19/SkolasInventara_DB/blob/master/bildes/Vizuala%20studija.png) Šeit es veidoju mājas lapu, izmantojot HTML , BOOTSTRAP , JAVASCRIPT , CSS programmēšanas valodas.
